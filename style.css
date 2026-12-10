@@ -1,0 +1,17 @@
+body {
+  font-family: 'Fira Code', monospace;
+}
+
+header {
+  background-color: #180f2d;
+  color: white;
+  background-clip: border-box;
+}
+
+header li {
+  display: inline;
+}
+
+header ul {
+  text-align: end;
+}
